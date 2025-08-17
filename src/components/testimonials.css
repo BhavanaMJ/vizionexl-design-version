@@ -1,0 +1,77 @@
+.testimonial-section {
+  background: #ffcc33;
+  padding: 80px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  height: 300px;
+}
+
+.testimonial-content {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: 300;
+  flex-shrink: 0;
+  color: black;
+}
+
+.quote-box {
+  max-width: 800px;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.slide-up {
+  transform: translateY(-20px);
+  opacity: 0;
+}
+
+.quote {
+  padding-left:90px;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: black;
+}
+
+
+.author {
+  padding-left:90px;
+  font-weight: bold;
+  color: #444;
+  font-size: 1.5rem;
+}
+
+.role {
+  color: #666;
+  font-size: 1rem;
+  padding-left:90px;
+}
+
+.dots {
+  margin-right:100px ;
+  position: absolute;
+  right: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.dot.active {
+  background: #000000;
+}

@@ -1,0 +1,76 @@
+.main {
+  height: 100vh;
+  width: 100vw;
+}
+
+.stats-grid {
+  display: grid;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  gap: 10px;
+}
+
+/* Rows share same gap + height distribution */
+.row {
+  display: grid;
+  gap: 10px;
+}
+
+/* Row-specific column layouts */
+.row1 {
+  flex: 1.5; /* take 40% of height */
+  grid-template-columns: 25% 25% 50%;
+}
+
+.row2 {
+  flex: 1.5; /* take 40% of height */
+  grid-template-columns: 40% 30% 30%;
+}
+
+.row3 {
+  flex: 1; /* take 20% of height */
+  grid-template-columns: 50% 50%;
+}
+
+/* Card styling */
+.stat-card {
+  height: 100%;
+  width: 100%;
+  background: #0a0f1a;
+  color: #e6c13f;
+  padding: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #e6c13f;
+}
+
+.stat-dets-heading{
+    font-size: 4rem;
+    color: #e6c13f;
+    width: 500px;
+    text-wrap-mode:nowrap;
+}
+
+.stat-card h2 {
+  font-size: 4rem;
+}
+
+.stat-card p {
+  color: white;
+  width: 50%;
+}
+
+.stat-dets {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stat-dets p {
+  font-size: 1.5rem;
+}
